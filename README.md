@@ -10,12 +10,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Engenheiro+Eletricista+%E2%86%92+Dados+%26+ML;Python+%7C+pandas+%7C+scikit-learn;Transformando+dados+em+decis%C3%B5es;Aluno+da+CESAR+School" alt="Typing Animation" />
 
-<br>
-
-<a href="https://github.com/Manoelhns">
-<img src="https://komarev.com/ghpvc/?username=Manoelhns&label=VISITAS%20AO%20PERFIL&color=22d3ee&style=flat-square" alt="Profile views"/>
-</a>
-
 </div>
 
 ---
