@@ -250,6 +250,9 @@ Previsão do colesterol total a partir de características do paciente (idade, p
 <a href="mailto:mhns@cesar.school">
 <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE"/>
 </a>
+<a href="https://wa.me/5581986728591">
+<img src="https://img.shields.io/badge/WhatsApp-0D1117?style=for-the-badge&logo=whatsapp&logoColor=22D3EE"/>
+</a>
 <a href="https://github.com/Manoelhns">
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/>
 </a>
